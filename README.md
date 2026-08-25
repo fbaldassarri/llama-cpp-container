@@ -1,3 +1,5 @@
+
+
 # Docker image to deploy a llama-cpp container with conda-ready environments 
 
 ## Requirements
@@ -32,7 +34,7 @@ chmod +x build start stop
 docker container attach llama-cpp-container
 ```
 
-## To connect remotly thorugh SSH
+## To connect remotely through SSH
 
 ```bash
 ssh 
